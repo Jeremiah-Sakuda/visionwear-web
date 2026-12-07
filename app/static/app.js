@@ -42,7 +42,7 @@ const outcomes = {
   delivery_failed: ["Request delivery failed", "The server did not acknowledge the request within five seconds."],
 };
 
-const INACTIVITY_LIMIT = 10 * 1000;
+const INACTIVITY_LIMIT = 5 * 60 * 1000;
 let lastActivity = Date.now();
 let inactivityTimer = null;
 let inactivityTimeoutPending = false;
